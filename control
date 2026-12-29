@@ -1,0 +1,9 @@
+Package: com.ismail.tweakname
+Name: TweakName
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Rootless iOS tweak template built with Theos
+Maintainer: Ismail El Arroud
+Author: Ismail El Arroud
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
